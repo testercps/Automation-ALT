@@ -1,0 +1,22 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- swipe:
+    direction: LEFT
+- tapOn: "Pemasok"
+- tapOn: "Cari Pemasok..."
+- inputText: "Jason"
+- tapOn: 
+    point: "50%,26%"
+- tapOn: "Utang\nTab 2 dari 3"
+- tapOn: 
+    point: "50%,26%"
+- tapOn: "Lakukan Pembayaran"
+- tapOn: "Pilih"
+- tapOn: "OCBC BANK"
+- tapOn: "Bayar"
+- assertVisible: "Pembelian Berhasil Dibayarkan"
+
+

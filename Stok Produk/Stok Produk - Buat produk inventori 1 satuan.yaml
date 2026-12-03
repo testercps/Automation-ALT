@@ -1,0 +1,26 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- tapOn: "Stok Produk"
+- tapOn:
+    point: "87%,89%"
+- tapOn: "Ex : LED TV"
+- inputText: "TV 10 Inch"
+- tapOn: "Pilih Kategori Produk"
+- swipe:
+    direction: UP
+- tapOn: "Umum"
+- swipe:
+    direction: UP
+- tapOn: "Pilih"
+- swipe:
+    direction: UP
+- tapOn: "PCS"
+- tapOn: "Pembelian dan Stok"
+- swipe:
+    direction: UP
+- tapOn: "Ya, kelola stok produk"
+- tapOn: "Simpan"
+- assertVisible: "Berhasil Disimpan"

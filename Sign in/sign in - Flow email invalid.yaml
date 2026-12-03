@@ -1,0 +1,21 @@
+appId: com.cpssoft.mobile.alpha
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible: "Pembukuan cepat\nbisa diakses di mana saja"
+- swipe:
+    direction: left
+    waitToSettleTimeoutMs: 10
+- swipe:
+    direction: left
+- tapOn: "Masuk/Daftar"
+- tapOn: "Masukkan Email / No. Handphone"
+- inputText: "mail@test"
+- tapOn: "Masukkan Password"
+- inputText: ${password}
+- hideKeyboard
+- assertVisible: "Email tidak valid"
+- assertVisible: 
+    text: "Masuk"
+    enabled: false

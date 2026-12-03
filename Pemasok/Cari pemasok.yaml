@@ -1,0 +1,20 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- swipe:
+    direction: LEFT
+- tapOn: "Pemasok"
+- tapOn: "Cari Pemasok..."
+- inputText: "jason"
+- assertVisible: "JA\nJason\n8046859580075"
+- eraseText
+- inputText: "V.00063"
+- assertVisible: "JA\nJason\n8046859580075"
+- eraseText
+- inputText: "8124893878758"
+- assertVisible: "JA\nJason\n8046859580075"
+- eraseText
+- inputText: "8046859580075"
+- assertVisible: "JA\nJason\n8046859580075"

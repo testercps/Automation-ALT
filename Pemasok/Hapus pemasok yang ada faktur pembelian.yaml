@@ -1,0 +1,18 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- swipe:
+    direction: left
+- tapOn: "Pemasok"
+- tapOn: "Cari Pemasok..."
+- inputText: "Jason"
+- tapOn:
+    point: "50%,29%"
+- tapOn:
+    point: 88%,3%
+- tapOn: "Hapus"
+- tapOn: "Ya"
+- assertVisible: "Tidak Dapat Dihapus"
+- assertVisible: "Tidak dapat menghapus faktur \"PI.2025.07.00036\". sudah ada pembayarannya"

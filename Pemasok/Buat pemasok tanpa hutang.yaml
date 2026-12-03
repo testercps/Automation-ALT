@@ -1,0 +1,42 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- swipe:
+    direction: LEFT
+- tapOn: "Pemasok"
+- tapOn:
+    point: "87%,89%"
+- tapOn: "Ex: William Smith"
+- inputText: "Jeremy"
+- tapOn: "Ex: 081313121312"
+- inputRandomNumber:
+    length: 13
+- tapOn:
+    text: "Ex: 081313121312"
+- inputRandomNumber:
+    length: 13
+- tapOn: "Ex: hallo@accurate.id"
+- inputRandomEmail
+- tapOn: "Nama Jalan"
+- inputRandomText
+- tapOn: "Kota/Kabupaten"
+- inputRandomCityName
+- tapOn: "Provinsi"
+- inputRandomText
+- tapOn: "Negara"
+- inputRandomCountryName
+- tapOn: "Kode pos"
+- inputRandomNumber:
+    length: 6
+- hideKeyboard
+- tapOn: "Simpan"
+- assertVisible: "Berhasil Disimpan"
+- tapOn: "Oke"
+- tapOn: "Cari Pemasok..."
+- inputText: "Jeremy"
+- tapOn: 
+    point: "50%,26%"
+- tapOn: "Utang\nTab 2 dari 3"
+- assertVisible: "Belum ada Data Utang\nPemasok ini belum memiliki data utang"

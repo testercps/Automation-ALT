@@ -1,0 +1,84 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- swipe:
+    direction: LEFT
+- tapOn: "Pemasok"
+- tapOn:
+    point: "87%,89%"
+- tapOn: "Ex: William Smith"
+- inputText: "Jason"
+- tapOn: "Ex: 081313121312"
+- inputRandomNumber:
+    length: 13
+- tapOn:
+    text: "Ex: 081313121312"
+- inputRandomNumber:
+    length: 13
+- tapOn: "Ex: hallo@accurate.id"
+- inputRandomEmail
+- tapOn: "Nama Jalan"
+- inputRandomText
+- tapOn: "Kota/Kabupaten"
+- inputRandomCityName
+- tapOn: "Provinsi"
+- inputRandomText
+- tapOn: "Negara"
+- inputRandomCountryName
+- tapOn: "Kode pos"
+- inputRandomNumber:
+    length: 6
+- hideKeyboard
+- swipe:
+    direction: up
+- tapOn: "+ Tambah Saldo Utang"
+- tapOn: "Ex: Rp. 88.888"
+- inputText: " 9.999.999.999"
+- hideKeyboard
+- tapOn: "Simpan"
+- tapOn: "+ Tambah Saldo Utang"
+- tapOn: "01 Jul 2025"
+- tapOn: "Bulan sebelumnya"
+- tapOn: "1, Minggu, 1 Juni 2025"
+- tapOn: "Simpan"
+- tapOn: "Ex: Rp. 88.888"
+- inputText: "100,123456"
+- hideKeyboard
+- tapOn: "Simpan"
+- tapOn: "+ Tambah Saldo Utang"
+- tapOn: "01 Jul 2025"
+- tapOn: "Pilih tahun\nJuli 2025"
+- tapOn: "2026"
+- tapOn: "Bulan berikutnya"
+- tapOn: "1, Sabtu, 1 Agustus 2026"
+- tapOn: "Simpan"
+- tapOn: "Ex: Rp. 88.888"
+- inputText: "1.000.999"
+- hideKeyboard
+- tapOn: "Simpan"
+- tapOn: "+ Tambah Saldo Utang"
+- tapOn: "01 Jul 2025"
+- tapOn: "Pilih tahun\nJuli 2025"
+- tapOn: "2026"
+- tapOn: "Bulan berikutnya"
+- tapOn: "Bulan berikutnya"
+- tapOn: "Bulan berikutnya"
+- tapOn: "Bulan berikutnya"
+- tapOn: "Bulan berikutnya"
+- tapOn: "3, Kamis, 3 Desember 2026, Hari ini"
+- tapOn: "Simpan"
+- tapOn: "Ex: Rp. 88.888"
+- inputText: "100"
+- hideKeyboard
+- tapOn: "Simpan"
+- tapOn: "Simpan"
+- assertVisible: "Berhasil Disimpan"
+- tapOn: "Oke"
+- tapOn: "Cari Pemasok..."
+- inputText: "Jason"
+- tapOn: 
+    point: "50%,26%"
+- tapOn: "Utang\nTab 2 dari 3"
+- assertVisible: "Total (4)\nRp. 10.001.001.198,123455"
