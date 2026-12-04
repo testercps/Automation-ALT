@@ -1,0 +1,30 @@
+appId: com.cpssoft.mobile.alpha
+---
+# Sign in, choose the database and open Pemasok from the menu
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- swipe:
+    direction: left
+- tapOn: "Pemasok"
+- tapOn:
+    point: "89%,92%"
+- tapOn:
+    point: "93%,6%"
+- tapOn: "Anton"
+- assertVisible: "Anton"
+- assertVisible: "0821312314123"
+- tapOn: "Simpan"
+- assertVisible: "Berhasil Disimpan"
+- tapOn: "Oke"
+- tapOn: "Cari Pemasok..."
+- inputText: "Anton"
+- tapOn: "AN\nAnton\n0821312314123"
+- tapOn:
+    point: 88%,3%
+- tapOn: "Ubah"
+- tapOn: "Ex: hallo@accurate.id"
+- inputRandomEmail
+- hideKeyboard
+- tapOn: "Simpan"
+- tapOn: "Ya"
