@@ -1,0 +1,18 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "./Buat penawaran dengan barang inv saldo, inv tanpa saldo, jasa, grup dan non persediaan.yaml"
+- tapOn: "Selesai"
+- tapOn: "Lihat Semua"
+- tapOn: 
+    point: "50%,36%"
+- tapOn: "Proses Penawaran"
+- tapOn: "Proses ke Faktur Penjualan"
+- tapOn: "Simpan"
+- tapOn: "Penjualan Berhasil Tersimpan"
+- tapOn: "Terima Pembayaran"
+- tapOn: "Bayar"
+- tapOn: "Penjualan Berhasil Dibayarkan"
+- tapOn:
+    point: 0%,3%
+- tapOn:
+    point: 88%,3%

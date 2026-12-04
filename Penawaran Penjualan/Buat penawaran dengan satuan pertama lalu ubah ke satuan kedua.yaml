@@ -1,0 +1,30 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- tapOn: "Penawaran"
+- tapOn:
+    point: "87%,89%"
+- tapOn: "Pilih Pelanggan"
+- tapOn: "AA\nAA arum\nC.00063"
+- tapOn: "Tambah"
+- tapOn: "Cari Produk..."
+- inputText: "Cicak"
+- tapOn: "Cicak 1 [s] inv saldo\n[100118] \nRp. 11.000\nDapat dijual 10 DUS (S)"
+- tapOn: "1 Produk\n1 Qty"
+- tapOn: "Simpan"
+- tapOn: "Selesai"
+- tapOn: "Lihat Semua"
+- tapOn: 
+    point: "50%,36%"
+- tapOn:
+    point: 88%,3%
+- tapOn: "Ubah"
+- tapOn: "Cicak 1 [s] inv saldo\nRp. 11.000\n[100118] \n1 PCS @Rp. 11.000 \nSalesman: Ardi  "
+- tapOn: "PCS"
+- tapOn: "BOX (S)"
+- tapOn: "Simpan"
+- tapOn: "Simpan"
+- tapOn: "Ya"
+- assertVisible: "Daftar Produk\nCicak 1 [s] inv saldo\nRp. 55.000\n[100118] \n1 BOX (S) @Rp. 55.000\nSalesman: Ardi"

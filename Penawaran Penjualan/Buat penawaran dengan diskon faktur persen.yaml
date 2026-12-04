@@ -1,0 +1,24 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- tapOn: "Penawaran"
+- tapOn:
+    point: "87%,89%"
+- tapOn: "Pilih Pelanggan"
+- tapOn: "AA\nAA arum\nC.00063"
+- tapOn: "Tambah"
+- tapOn: "Cari Produk..."
+- inputText: "Cicak"
+- tapOn: 
+    point: "43%, 24%"
+- tapOn: "1 Produk\n1 Qty"
+- tapOn: "Rincian Total"
+- tapOn:
+    text: "0"
+    index: 1
+- inputText: "10000"
+- hideKeyboard
+- tapOn: "Simpan"
+- tapOn: "Penawaran Berhasil Tersimpan"

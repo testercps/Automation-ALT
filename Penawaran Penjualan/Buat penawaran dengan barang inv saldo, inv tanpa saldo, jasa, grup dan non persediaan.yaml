@@ -1,0 +1,32 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- tapOn: "Penawaran"
+- tapOn:
+    point: "87%,89%"
+- tapOn: "Pilih Pelanggan"
+- tapOn: "AA\nAA arum\nC.00063"
+- tapOn: "Tambah"
+- tapOn: "Cari Produk..."
+- inputText: "Cicak"
+# 1. Cicak 1 [s] inv saldo (Y: 17.5% - 30.5%)
+- tapOn:
+    point: "43%, 24%"
+
+# 2. Cicak 2 [s] non inv (Y: 32.5% - 45.5%)
+- tapOn:
+    point: "43%, 39%"
+
+# 4. Cicak 4 [s] JASA (Y: 63.0% - 76.0%)
+- tapOn:
+    point: "43%, 69%"
+
+# 5. Cicak Bundling 001 S (Y: 78.0% - 88.5% - sebagian tertutup bilah bawah)
+- tapOn:
+    point: "43%, 83%"
+- tapOn:
+    point: "50%, 93%"
+- tapOn: "Simpan"
+- tapOn: "Penawaran Berhasil Tersimpan"
