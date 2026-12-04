@@ -1,0 +1,23 @@
+appId: com.cpssoft.mobile.alpha
+---
+- runFlow: "../Sign in/sign in - Flow normal email.yaml"
+- tapOn: "[M\n[TEST] MORPHEUS\nAktif s/d: 4 April 2027"
+- tapOn: "Menu"
+- swipe:
+    direction: left
+- swipe:
+    direction: left
+- tapOn: "Departemen"
+- tapOn:
+    point: "87%,89%"
+- tapOn: "Ex: Departemen Keuangan"
+- inputRandomText
+- tapOn: "Ex: Departemen yang mengatur keuangan"
+- inputRandomText
+- hideKeyboard
+- tapOn: "Ya. Departemen ini merupakan sub\ndepartemen dari departemen lain"
+- tapOn: "Pilih Departemen Parent"
+- tapOn:
+    point: "50%, 33%"
+- tapOn: "Simpan"
+- assertVisible: "Berhasil Disimpan"
